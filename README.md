@@ -10,11 +10,6 @@ A Java Swing desktop productivity app combining **habit tracking**, a **Pomodoro
 
 ---
 
-## Screenshots
-
-> _Add screenshots here once available — e.g. `![Dashboard](screenshots/dashboard.png)`_
-
----
 
 ## Features
 
